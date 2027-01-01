@@ -1,0 +1,91 @@
+message,category
+Cannot log in to my account,ACCESS_PERMISSIONS
+My password reset link is not working,ACCESS_PERMISSIONS
+I cannot access my account after changing password,ACCESS_PERMISSIONS
+My two factor authentication code keeps failing,ACCESS_PERMISSIONS
+I am not receiving my MFA verification code,ACCESS_PERMISSIONS
+Please give me access to the shared project folder,ACCESS_PERMISSIONS
+My account is locked and I cannot sign in,ACCESS_PERMISSIONS
+I need admin permissions for my workspace,ACCESS_PERMISSIONS
+My employee role does not allow me to open this file,ACCESS_PERMISSIONS
+I forgot my password and need to reset it,ACCESS_PERMISSIONS
+Login keeps rejecting my correct credentials,ACCESS_PERMISSIONS
+Please enable access to my team dashboard,ACCESS_PERMISSIONS
+How do I recover my account,ACCESS_PERMISSIONS
+My authentication application is not generating codes,ACCESS_PERMISSIONS
+I lost access to my registered email account,ACCESS_PERMISSIONS
+The application crashes whenever I open it,BUG_REPORT
+The dashboard displays a server error,BUG_REPORT
+File upload is broken and does not finish,BUG_REPORT
+The website keeps freezing unexpectedly,BUG_REPORT
+I receive a 500 error when saving changes,BUG_REPORT
+The search button is not working,BUG_REPORT
+My application crashes after clicking submit,BUG_REPORT
+The reports page shows a blank screen,BUG_REPORT
+The download feature is broken,BUG_REPORT
+The system keeps displaying incorrect results,BUG_REPORT
+I found a bug in the notification system,BUG_REPORT
+The application stops responding after login,BUG_REPORT
+The website is not loading properly,BUG_REPORT
+My saved changes disappear unexpectedly,BUG_REPORT
+The API returns an unexpected error,BUG_REPORT
+I was charged twice for my subscription,BILLING_ACCOUNT
+Please send me my latest invoice,BILLING_ACCOUNT
+My payment failed during checkout,BILLING_ACCOUNT
+I want to upgrade my subscription plan,BILLING_ACCOUNT
+How can I change my monthly billing date,BILLING_ACCOUNT
+I need a refund for my last payment,BILLING_ACCOUNT
+My credit card payment is being declined,BILLING_ACCOUNT
+Why is my subscription renewal amount different,BILLING_ACCOUNT
+Please cancel my current subscription,BILLING_ACCOUNT
+I have not received my payment receipt,BILLING_ACCOUNT
+My invoice contains an incorrect amount,BILLING_ACCOUNT
+I want to update my billing information,BILLING_ACCOUNT
+My subscription was renewed unexpectedly,BILLING_ACCOUNT
+How much does the premium plan cost,BILLING_ACCOUNT
+My payment was deducted but my account was not upgraded,BILLING_ACCOUNT
+Please add a dark mode option,FEATURE_REQUEST
+I would like a new export to PDF feature,FEATURE_REQUEST
+Can you add team collaboration tools,FEATURE_REQUEST
+It would be useful to have custom notifications,FEATURE_REQUEST
+Please introduce keyboard shortcuts,FEATURE_REQUEST
+I suggest adding an advanced search filter,FEATURE_REQUEST
+We need a bulk download option,FEATURE_REQUEST
+Can you add an automatic report generator,FEATURE_REQUEST
+I would like to customize my dashboard,FEATURE_REQUEST
+Please support additional file formats,FEATURE_REQUEST
+A mobile application would be a useful addition,FEATURE_REQUEST
+Please add an integration with our calendar,FEATURE_REQUEST
+Could you introduce customizable user roles,FEATURE_REQUEST
+I suggest a better ticket management workflow,FEATURE_REQUEST
+It would be great to have scheduled reports,FEATURE_REQUEST
+Where can I find the user documentation,GENERAL_INQUIRY
+What are your customer support hours,GENERAL_INQUIRY
+How does the reporting system work,GENERAL_INQUIRY
+Can you explain your privacy policy,GENERAL_INQUIRY
+What features are included in the basic plan,GENERAL_INQUIRY
+Where can I read the terms and conditions,GENERAL_INQUIRY
+How do I learn to use the dashboard,GENERAL_INQUIRY
+What is the process for creating a new project,GENERAL_INQUIRY
+Do you provide documentation for developers,GENERAL_INQUIRY
+How can I contact the support department,GENERAL_INQUIRY
+Where can I find the product guide,GENERAL_INQUIRY
+What does the account verification process mean,GENERAL_INQUIRY
+How does your notification system work,GENERAL_INQUIRY
+Can you explain the available subscription options,GENERAL_INQUIRY
+Where can I find information about your service,GENERAL_INQUIRY
+"Hello, I just wanted to say thank you",OTHER
+I have something unrelated to discuss,OTHER
+Can someone contact me about another matter,OTHER
+I am not sure which department I need,OTHER
+Please help me with something,OTHER
+I have a question but I do not know the category,OTHER
+Good morning support team,OTHER
+I would like to speak with someone,OTHER
+This message does not describe my issue,OTHER
+I need assistance with an unclear matter,OTHER
+Can you direct me to the right department,OTHER
+I want to share some feedback,OTHER
+Something is bothering me about the service,OTHER
+I am contacting you for an unspecified reason,OTHER
+Please review my general concern,OTHER
